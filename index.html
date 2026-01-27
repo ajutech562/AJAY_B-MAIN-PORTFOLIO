@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -9,19 +10,19 @@
     <link rel="stylesheet" href="style.css">
 
     <!-- Font Awesome (icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
 
     <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
     <!-- Header -->
     <header class="header">
         <a class="logo" href="#home">Ajay B</a>
         <nav class="navbar">
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
+            <a href="#about" class="nav-link active">About</a>
             <a href="#skills" class="nav-link">Skills</a>
             <a href="#projects" class="nav-link">Projects</a>
             <a href="#contact" class="nav-link">Contact</a>
@@ -39,11 +40,12 @@
 
         <div class="hero-right hidden">
             <h1 class="hero-title">
-                Hi, I’m <span class="accent">Ajay</span><br/>
+                Hi, I’m <span class="accent">Ajay</span><br />
                 <span class="subtitle">Java Full Stack Developer</span>
             </h1>
             <p class="hero-desc">
-                I build responsive web applications using <strong>Java (Spring Boot)</strong> and <strong>React.js</strong>. 
+                I build responsive web applications using <strong>Java (Spring Boot)</strong> and
+                <strong>React.js</strong>.
                 I focus on clean architecture, readable code and great user experience.
             </p>
 
@@ -88,7 +90,7 @@
 
             <div class="about-card stats-card hidden">
                 <div class="stat">
-                    <strong>3+</strong>
+                    <strong>8+</strong>
                     <p>Major Projects</p>
                 </div>
                 <div class="stat">
@@ -107,38 +109,10 @@
     <section id="skills" class="skills">
         <h2 class="section-title hidden">Skills</h2>
 
-        <div class="skill-grid">
-            <div class="skill-card hidden" data-level="90">
-                <div class="skill-top">
-                    <i class="fa-brands fa-java"></i>
-                    <h4>Java</h4>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress" style="--target:90%"></div>
-                </div>
-            </div>
-
-            <div class="skill-card hidden" data-level="85">
-                <div class="skill-top">
-                    <i class="fa-solid fa-cubes-stacked"></i>
-                    <h4>Spring Boot</h4>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress" style="--target:85%"></div>
-                </div>
-            </div>
-
-            <div class="skill-card hidden" data-level="80">
-                <div class="skill-top">
-                    <i class="fa-brands fa-react"></i>
-                    <h4>React.js</h4>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress" style="--target:80%"></div>
-                </div>
-            </div>
-
-            <div class="skill-card hidden" data-level="90">
+        <!-- Frontend Skills -->
+        <h3 class="skill-category-title hidden">Frontend Development</h3>
+        <div class="skill-grid frontend-skills">
+            <div class="skill-card hidden" data-level="90" style="transition-delay:0ms">
                 <div class="skill-top">
                     <i class="fa-brands fa-html5"></i>
                     <h4>HTML / CSS / JS</h4>
@@ -148,7 +122,51 @@
                 </div>
             </div>
 
-            <div class="skill-card hidden" data-level="85">
+            <div class="skill-card hidden" data-level="80" style="transition-delay:100ms">
+                <div class="skill-top">
+                    <i class="fa-brands fa-react"></i>
+                    <h4>React.js</h4>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="--target:80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card hidden" data-level="75" style="transition-delay:200ms">
+                <div class="skill-top">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <h4>Responsive Design</h4>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="--target:75%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend Skills -->
+        <h3 class="skill-category-title hidden" style="transition-delay:300ms">Backend Development</h3>
+        <div class="skill-grid backend-skills">
+            <div class="skill-card hidden" data-level="90" style="transition-delay:400ms">
+                <div class="skill-top">
+                    <i class="fa-brands fa-java"></i>
+                    <h4>Java</h4>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="--target:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card hidden" data-level="85" style="transition-delay:500ms">
+                <div class="skill-top">
+                    <i class="fa-solid fa-cubes-stacked"></i>
+                    <h4>Spring Boot</h4>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="--target:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card hidden" data-level="85" style="transition-delay:600ms">
                 <div class="skill-top">
                     <i class="fa-solid fa-database"></i>
                     <h4>MySQL</h4>
@@ -158,7 +176,7 @@
                 </div>
             </div>
 
-            <div class="skill-card hidden" data-level="80">
+            <div class="skill-card hidden" data-level="80" style="transition-delay:700ms">
                 <div class="skill-top">
                     <i class="fa-brands fa-github"></i>
                     <h4>Git / GitHub</h4>
@@ -167,57 +185,166 @@
                     <div class="progress" style="--target:80%"></div>
                 </div>
             </div>
+
+            <div class="skill-card hidden" data-level="75" style="transition-delay:800ms">
+                <div class="skill-top">
+                    <i class="fa-solid fa-server"></i>
+                    <h4>REST APIs</h4>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="--target:75%"></div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="projects">
-        <h2 class="section-title hidden">Featured Projects</h2>
-        <p class="projects-sub hidden">Selected projects showing backend + frontend work.</p>
+        <h2 class="section-title hidden">Projects</h2>
+        <p class="projects-sub hidden">A collection of full-stack applications showcasing my development skills.</p>
 
         <div class="projects-grid">
+            <!-- Project 1: nearby pg finder -->
             <article class="project-card hidden" data-aos="zoom-in">
-                <img src="django.png" alt="Django project image">
+                <img src="Screenshot 2025-10-28 100624.png" alt="E-Commerce Platform">
                 <div class="project-body">
-                    <h3>Django Web Tool (UI + Integration)</h3>
+                    <h3>Nearby PG Finder – Web Application</h3>
                     <p>
-                        A Django-based utility that modifies and enhances web app components.
-                        I handled backend endpoints, template integration and deployment-ready structure.
+Nearby PG Finder is a responsive web app that helps users quickly find nearby PG accommodations with details like rent, amenities, distance, and availability through a simple, user-friendly interface.
                     </p>
                     <div class="project-footer">
-                        <span class="tech-pill">Django</span>
+                        <span class="tech-pill">HTML</span>
+                        <span class="tech-pill">css</span>
+                        <span class="tech-pill">JS</span>
+                        <a href="#" class="btn small">View Project</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: Task Management App -->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:80ms">
+                <img src="task.png" alt="Task Management App">
+                <div class="project-body">
+                    <h3>Task Management System</h3>
+                    <p>
+                        Collaborative task tracker with real-time updates, user authentication, role-based access
+                        control,
+                        and deadline notifications. Built with Spring Security and WebSocket integration.
+                    </p>
+                    <div class="project-footer">
+                        <span class="tech-pill">Java</span>
+                        <span class="tech-pill">Spring Boot</span>
+                       <!--<span class="tech-pill"></span>--> 
                         <a href="#" class="btn small">View Repo</a>
                     </div>
                 </div>
             </article>
 
-            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:120ms">
-                <img src="apple-music-fitness.webp" alt="UI project image">
+            <!-- Project 3: Django Web Tool -->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:160ms">
+                <img src="django.png" alt="Django project image">
                 <div class="project-body">
-                    <h3>Workout Music UI (Figma → React)</h3>
+                    <h3>Django Web Tool (UI + Integration)</h3>
                     <p>
-                        Designed UI in Figma and implemented responsive React components to integrate music playback in a fitness flow.
+                        A Django-based utility that modifies and enhances web app components.
+                        Handled backend endpoints, template integration and deployment-ready structure.
+                    </p>
+                    <div class="project-footer">
+                         <span class="tech-pill">HTML</span>
+                        <span class="tech-pill">Django</span>
+                        <span class="tech-pill">Python</span>
+                        <a href="#" class="btn small">View Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: Weather Dashboard -->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:240ms">
+                <img src="weather.png" alt="Weather Dashboard">
+                <div class="project-body">
+                    <h3>Weather Dashboard</h3>
+                    <p>
+                        Interactive weather application with location-based forecasts, historical data visualization,
+                        and weather alerts. Integrated third-party APIs with custom caching layer.
                     </p>
                     <div class="project-footer">
                         <span class="tech-pill">React.js</span>
+                        <span class="tech-pill">REST API</span>
+                        <a href="#" class="btn small">Live Demo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 5: Workout Music UI -->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:320ms">
+                <img src="apple-music-fitness.webp" alt="UI project image">
+                <div class="project-body">
+                    <h3>Workout Music UI (Figma)</h3>
+                    <p>
+                        Designed UI in Figma and implemented responsive React components to integrate music playback
+                        in a fitness flow with playlist management and workout tracking.
+                    </p>
+                    <div class="project-footer">
+                        <span class="tech-pill">Miro</span>
+                        <span class="tech-pill">Figma</span>
                         <a href="#" class="btn small">View Design</a>
                     </div>
                 </div>
             </article>
 
-            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:240ms">
+            <!-- Project 6: movies-->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:400ms">
+                <img src="movies.png" alt="Blog Platform">
+                <div class="project-body">
+                    <h3>Movies Recommendation Website</h3>
+                    <p>
+                       A responsive Movies Updates website built using HTML, CSS, and JavaScript that displays the latest movie updates, release details, and trailers with an interactive and user-friendly interface.
+                    </p>
+                    <div class="project-footer">
+                        <span class="tech-pill">HTML</span>
+                        <span class="tech-pill">Css</span>
+                        <span class="tech-pill">JS</span>
+                        <a href="#" class="btn small">View Project</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 7: Wild Animal Detection -->
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:480ms">
                 <img src="1-s2.0-S1617138125002407-gr4.jpg" alt="AI project image">
                 <div class="project-body">
                     <h3>Wild Animal Detection System</h3>
                     <p>
-                        Sensor + detection system to alert households when wildlife is nearby. Responsible for data pipeline and alert logic.
+                        IoT-based sensor and detection system to alert households when wildlife is nearby.
+                        Responsible for data pipeline, real-time alert logic, and notification system.
                     </p>
                     <div class="project-footer">
-                        <span class="tech-pill">Sensors • Backend</span>
+                        <span class="tech-pill">IoT</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">Backend</span>
                         <a href="#" class="btn small">Read More</a>
                     </div>
                 </div>
             </article>
+
+            <!-- Project 8: Real-Time Chat App 
+            <article class="project-card hidden" data-aos="zoom-in" style="transition-delay:560ms">
+                <img src="Screenshot 2025-10-28 100624.png" alt="Chat Application">
+                <div class="project-body">
+                    <h3>Real-Time Chat Application</h3>
+                    <p>
+                        WebSocket-based messaging app with group chats, file sharing, typing indicators, and message
+                        history.
+                        Implemented with Spring Boot backend and React frontend.
+                    </p>
+                    <div class="project-footer">
+                        <span class="tech-pill"></span>
+                        <span class="tech-pill">Spring Boot</span>
+                        <span class="tech-pill">React</span>
+                        <a href="#" class="btn small">View Demo</a>
+                    </div>
+                </div>
+            </article>-->
         </div>
     </section>
 
@@ -271,9 +398,11 @@
                 <div class="info follow">
                     <h4>Follow</h4>
                     <div class="icons">
-                        <a href="https://www.linkedin.com/in/ajay-b-070a0255a" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.linkedin.com/in/ajay-b-070a0255a" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
                         <a href="https://github.com/ajutech562" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.instagram.com/ajjuuo_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/ajjuuo_/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
                     </div>
                 </div>
 
@@ -287,11 +416,12 @@
     <footer class="footer">
         <div>© 2025 Ajay B</div>
         <div class="footer-links">
-            <a href="#projects">Projects</a> • <a href="#contact">Contact</a>
+          
         </div>
     </footer>
 
     <!-- Scripts -->
     <script src="script.js"></script>
 </body>
+
 </html>
