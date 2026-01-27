@@ -1,3 +1,4 @@
+
 /* ---------- Heavy interactive JS (scroll reveal, progress animation, nav highlight) ---------- */
 
 /* Helper: observe many elements */
@@ -116,3 +117,4 @@ if (hamburger) {
 }
 
 /* Accessibility: trap focus if mobile nav open (simple) */
+
